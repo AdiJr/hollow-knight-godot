@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dckgnnhbevn5d"]
+
+[ext_resource type="Script" uid="uid://nrn633kivljt" path="res://Floor.cs" id="2_r0du0"]
+[ext_resource type="Script" uid="uid://vv5fnplhy8kd" path="res://Knight.cs" id="2_uu6xs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hslbq"]
+size = Vector2(40, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y4u8p"]
+size = Vector2(1152, 40)
+
+[node name="Node2D" type="Node2D" unique_id=695620287]
+
+[node name="Knight" type="CharacterBody2D" parent="." unique_id=575711742]
+position = Vector2(576, 400)
+script = ExtResource("2_uu6xs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Knight" unique_id=171840966]
+shape = SubResource("RectangleShape2D_hslbq")
+
+[node name="Visual" type="Polygon2D" parent="Knight" unique_id=863501643]
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=837446133]
+position = Vector2(576, 600)
+script = ExtResource("2_r0du0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=156922946]
+shape = SubResource("RectangleShape2D_y4u8p")
+
+[node name="Visual" type="Polygon2D" parent="Floor" unique_id=175544610]
+uv = PackedVector2Array(141.25024, -42.999695)
